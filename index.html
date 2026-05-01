@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoVision | Live Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header>
+            <h1><i class="fab fa-bitcoin"></i> CryptoVision</h1>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Kriptovalyutani qidiring...">
+            </div>
+        </header>
+
+        <main>
+            <div class="market-status">
+                <p>Bugungi bozor holati: <span id="market-update">Yangilanmoqda...</span></p>
+            </div>
+
+            <table class="crypto-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Nom</th>
+                        <th>Narx</th>
+                        <th>24s O'zgarish</th>
+                        <th>Market Cap</th>
+                    </tr>
+                </thead>
+                <tbody id="crypto-container">
+                    <!-- Ma'lumotlar JS orqali keladi -->
+                </tbody>
+            </table>
+
+            <div id="loader" class="loader"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
